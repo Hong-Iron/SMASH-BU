@@ -1,0 +1,34 @@
+{
+ "region": "충남 천안시 동남구 안서동",
+ "nameEn": "Baekseok University",
+ "added": "2026-10-24",
+ "rank": 102,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "SMU-CHEONAN",
+   "campus": "상명대학교 천안캠퍼스",
+   "km": 0.9
+  },
+  {
+   "code": "HOSEO-CHEONAN",
+   "campus": "호서대학교 천안캠퍼스",
+   "km": 1.3
+  },
+  {
+   "code": "DANKOOK-CHEONAN",
+   "campus": "단국대학교 천안캠퍼스",
+   "km": 1.4
+  },
+  {
+   "code": "KONGJU-CHEONAN",
+   "campus": "국립공주대학교 천안캠퍼스",
+   "km": 3.3
+  },
+  {
+   "code": "NAZARENE",
+   "campus": "나사렛대학교",
+   "km": 7.6
+  }
+ ]
+}
